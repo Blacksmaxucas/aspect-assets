@@ -1,0 +1,292 @@
+{
+  "images": [
+    {
+      "name": "colorpicker_gradient",
+      "source_url": "http://solar-ui-fivem.netlify.app/zenix/gradientpicker.png",
+      "file": "images/colorpicker_gradient.png",
+      "status": "ready",
+      "sha256": "13c8d9d2cf982e24fad2f6a1914d76d7b65db1b534c507e09501e4c0ed7a8402",
+      "bytes": 22515,
+      "width": 195,
+      "height": 153
+    },
+    {
+      "name": "colorpicker_huebar",
+      "source_url": "http://solar-ui-fivem.netlify.app/zenix/gradientbar.png",
+      "file": "images/colorpicker_huebar.png",
+      "status": "ready",
+      "sha256": "9834fc70b233a78c39cdecdf421344b1122e4b2db8f49c3fe63958e924a07f3f",
+      "bytes": 1500,
+      "width": 194,
+      "height": 7
+    },
+    {
+      "name": "logo1",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/logo.png",
+      "file": "images/logo1.png",
+      "status": "ready",
+      "sha256": "74708629b86329fec8bb3943cf7466c22287e87a12f39db92a6da40e137fbd73",
+      "bytes": 7527,
+      "width": 171,
+      "height": 36
+    },
+    {
+      "name": "weapon_assaultrifle_mk2",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_assaultrifle_mk2.png",
+      "file": "images/weapon_assaultrifle_mk2.png",
+      "status": "ready",
+      "sha256": "09391ae6f0201d31cd23923e1392bc91ad381de0efd7bfe35ef46f650a4effc3",
+      "bytes": 20275,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_assaultshotgun",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_assaultshotgun.png",
+      "file": "images/weapon_assaultshotgun.png",
+      "status": "ready",
+      "sha256": "e6d9b7988bba35f9589758c518162e3e635187b9c7c9dc5c2b135e1c37a9a8bb",
+      "bytes": 23214,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_assaultsmg",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_assaultsmg.png",
+      "file": "images/weapon_assaultsmg.png",
+      "status": "ready",
+      "sha256": "242242a82cfb536883031468d832bfa8d1cfe75e21bfbc6bb831b33cfb908140",
+      "bytes": 28163,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_bat",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_bat.png",
+      "file": "images/weapon_bat.png",
+      "status": "ready",
+      "sha256": "5769d06f6a8c39cc9df147baa1df1d767113da8b8c31cd7f46c09e724deb5fba",
+      "bytes": 13654,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_carbinerifle",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_carbinerifle.png",
+      "file": "images/weapon_carbinerifle.png",
+      "status": "ready",
+      "sha256": "0663247b30d7d77b672fd32f87a32ad18e673bcff817cb0a9468ab9d5660ffc9",
+      "bytes": 25103,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_carbinerifle_mk2",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_carbinerifle_mk2.png",
+      "file": "images/weapon_carbinerifle_mk2.png",
+      "status": "ready",
+      "sha256": "7a3d6d168654c03bdb4b4c40c31f4b3592fe1acc8fcfa1b7dc9f999fef54b174",
+      "bytes": 23901,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_combatpdw",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_combatpdw.png",
+      "file": "images/weapon_combatpdw.png",
+      "status": "ready",
+      "sha256": "9c2b5205999fc17a11aebe28ed845e3df471884723d5de8129a29f7539ba5ab4",
+      "bytes": 21495,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_combatpistol",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_combatpistol.png",
+      "file": "images/weapon_combatpistol.png",
+      "status": "ready",
+      "sha256": "317f6681d6f8c32629182e9ec5fc101cfba435cd9708d65a0ae2c901b032956d",
+      "bytes": 28580,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_grenade",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_grenade.png",
+      "file": "images/weapon_grenade.png",
+      "status": "ready",
+      "sha256": "c38c52687a5aa2bf6c48e878d56f24fe5f00b8cd25e3faf419e422b581d31077",
+      "bytes": 30113,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_gusenberg",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_gusenberg.png",
+      "file": "images/weapon_gusenberg.png",
+      "status": "ready",
+      "sha256": "6c92f7a813a4e097a491162cb3d37e7a4e4fffbba9783b8ed2486333c6801935",
+      "bytes": 16866,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_heavysniper",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_heavysniper.png",
+      "file": "images/weapon_heavysniper.png",
+      "status": "ready",
+      "sha256": "e16b1bf05cd362f8e4162b999da47e792fafb24059c2b88725056a338cc164c8",
+      "bytes": 18929,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_knife",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_knife.png",
+      "file": "images/weapon_knife.png",
+      "status": "ready",
+      "sha256": "9eee8bc96e5d352ccc6351ca4a1555ba7f28d6f88b8cdd7f9e4d3dff6383052d",
+      "bytes": 20741,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_knuckle",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_knuckle.png",
+      "file": "images/weapon_knuckle.png",
+      "status": "ready",
+      "sha256": "ffc001eaf38b8b3da2caa0e68c168a9405b39eaa9d0a1cd6cc2438512254c464",
+      "bytes": 38263,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_machinepistol",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_machinepistol.png",
+      "file": "images/weapon_machinepistol.png",
+      "status": "ready",
+      "sha256": "43571460992424fd88faaf06b69a880b0db94954669059e8729f5618c17ca11e",
+      "bytes": 23799,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_microsmg",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_microsmg.png",
+      "file": "images/weapon_microsmg.png",
+      "status": "ready",
+      "sha256": "6de0a8355f483f18d9534c9eaf30acfc22f176855f9b2d0c12b1b5830c1da8d2",
+      "bytes": 23861,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_minismg",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_minismg.png",
+      "file": "images/weapon_minismg.png",
+      "status": "ready",
+      "sha256": "d70af5db3073293f9528c326799451bb5db8426b31c1bbb15ad2919bf38cf7b6",
+      "bytes": 30775,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_molotov",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_molotov.png",
+      "file": "images/weapon_molotov.png",
+      "status": "ready",
+      "sha256": "3d544d2f3755ad0f87cc372a1d4a5a2f347a827ada66d7f62760c57a87f7ba4a",
+      "bytes": 23686,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_pistol_mk2",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_pistol_mk2.png",
+      "file": "images/weapon_pistol_mk2.png",
+      "status": "ready",
+      "sha256": "24a9db583a1084881970f661a6a3a0af9a490eb2d01baa70e693a3c49a9a9a94",
+      "bytes": 31121,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_pumpshotgun",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_pumpshotgun.png",
+      "file": "images/weapon_pumpshotgun.png",
+      "status": "ready",
+      "sha256": "556f1a89bdf9d324ff2644fa79d1ce2c37bf5b3251e1fcee7e130ed3b962cc16",
+      "bytes": 18933,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_raypistol",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_raypistol.png",
+      "file": "images/weapon_raypistol.png",
+      "status": "ready",
+      "sha256": "7ec9892dd7f44b42d47861f4c67bb903ea184303081a113c47f9a405437ef74b",
+      "bytes": 26495,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_smg",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_smg.png",
+      "file": "images/weapon_smg.png",
+      "status": "ready",
+      "sha256": "f7807fc0fbea8a75a7ac2a93d7af98cb520e41e234630e412dc49734ece4d7f2",
+      "bytes": 24321,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_sniperrifle",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_sniperrifle.png",
+      "file": "images/weapon_sniperrifle.png",
+      "status": "ready",
+      "sha256": "c18671b4badb8ad8ad86aa26c4ad7b28da3d4077e0a577c4caa42d76d28d2b5a",
+      "bytes": 19199,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_specialcarbine_mk2",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_specialcarbine_mk2.png",
+      "file": "images/weapon_specialcarbine_mk2.png",
+      "status": "ready",
+      "sha256": "dbb524250f7ea2bf377fa89b4fc940c53fb585bb6e715e2a34d61911d06d5841",
+      "bytes": 26750,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_stickybomb",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_stickybomb.png",
+      "file": "images/weapon_stickybomb.png",
+      "status": "ready",
+      "sha256": "5e8b8909daab8593779a5159842e6aec06321d60ad10e1d9ffd1d8966f7bab85",
+      "bytes": 33032,
+      "width": 228,
+      "height": 228
+    },
+    {
+      "name": "weapon_switchblade",
+      "source_url": "https://solar-ui-fivem.netlify.app/aspect/armas/weapon_switchblade.png",
+      "file": "images/weapon_switchblade.png",
+      "status": "ready",
+      "sha256": "d0d75a7ce5cc31710ecb042dfb00c6393e4916da08834bb865e6a706efe3d9c3",
+      "bytes": 18357,
+      "width": 228,
+      "height": 228
+    }
+  ],
+  "excluded": [
+    {
+      "name": "discordImage",
+      "reason": "Discord image intentionally preserved at source"
+    }
+  ],
+  "total": 28,
+  "ready": 28
+}
